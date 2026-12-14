@@ -42,7 +42,7 @@ No skill installation guide is needed because no skill is required. Generic read
 
 Flow account and saved Option C character/Aoede Kustom voice are needed ONLY to generate a new opening. They do not travel in ZIP. No Flow account/resource export or new generation was performed. Supplied footage can be rendered offline after dependency/browser installation. Reusable Flow prompt is newly documented from requirements, not recovered historical prompts.
 
-GitHub: gh token invalid for personal account, connector org list empty and named repo search empty. Organization ownership remains unspecified; no company repo pushed to a personal account. Local checkpoint/tag ready.
+GitHub at kit freeze: gh token invalid, no authorized target. After freeze the user explicitly selected allamaja/animasi-dam and gh authentication became valid. Existing repository was PUBLIC with only an initial README; changed to PRIVATE and verified before source push. Original history retained; kit-v1.0.0 remains the frozen source checkpoint. GitHub is optional for rendering.
 
 Drive: connected account can create/upload; initially private-looking folder later read back with inherited anyone:writer. Automatic public-link removal cannot change inherited folder permissions. Both newly uploaded video copies were moved to Trash, ZIP upload was withheld during remediation. Owner then confirmed setting Restricted; connector independently verified root/master/both output folders now shared=false, owner only. Distribution resumes only after workflow validation and permission readback. This was a distribution incident, not a render dependency. No credentials included or requested in chat.
 

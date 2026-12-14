@@ -56,3 +56,5 @@ src/ komposisi bersama; raw/ footage utama; public/brand dan public/fonts aset r
 Unduhan ZIP lengkap sudah menyertakan media. Checkout Git saja memerlukan pemulihan raw/*.mp4, partners/**/*.mp4 dan assets/reference/*.mp4 dari ZIP dengan versi sama. Lihat docs/ASSET_RESTORE.md. Jangan mengganti file hilang dengan video sembarang. COLLABORATION.md menjelaskan cabang dan penggabungan perubahan.
 
 Kebutuhan wajib/opsional, akun Flow, kemampuan AI dan kompatibilitas: docs/CAPABILITY_MIGRATION.md. Pada Windows pilih folder ekstrak pendek untuk menghindari batas path browser.
+
+Repositori source resmi yang ditentukan pengguna: https://github.com/allamaja/animasi-dam (PRIVATE). Tag kit-v1.0.0 menunjuk source persis saat ZIP 1.0.0 dibekukan; commit sesudahnya memuat integrasi riwayat dan informasi publikasi GitHub.
