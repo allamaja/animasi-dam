@@ -1,0 +1,111 @@
+{
+  "slug": "nama-kbih",
+  "name": "KBIH NAMA RESMI",
+  "logo": "logo.png",
+  "scene01": {
+    "file": "scene01.mp4",
+    "inSec": 0,
+    "outSec": 15,
+    "gainDb": 3.4
+  },
+  "opening": {
+    "layout": "band",
+    "titleLines": [
+      "Pembayaran DAM",
+      "Tanah Air 2027"
+    ],
+    "year": "",
+    "partnerLabel": "Bekerja sama dengan",
+    "partnerName": "LAZ Nurul Hayat",
+    "bankLabel": "Melalui",
+    "bankName": "Bank Syariah Indonesia (BSI)",
+    "cues": {
+      "logoIn": 1.45,
+      "logoOut": 3.55,
+      "titleIn": 3.8,
+      "yearIn": 4.75,
+      "partnerIn": 5.7,
+      "partnerNameIn": 6.75,
+      "bankIn": 7.1
+    },
+    "sfx": [
+      {
+        "t": 1.45,
+        "type": "thud"
+      },
+      {
+        "t": 3.8,
+        "type": "thud"
+      },
+      {
+        "t": 4.75,
+        "type": "thud"
+      },
+      {
+        "t": 5.7,
+        "type": "tick"
+      },
+      {
+        "t": 6.75,
+        "type": "thud"
+      },
+      {
+        "t": 7.85,
+        "type": "swish"
+      }
+    ],
+    "positions": {
+      "logo": {
+        "x": 450,
+        "y": 870,
+        "width": 290
+      },
+      "title": {
+        "x": 540,
+        "y": 872
+      },
+      "year": {
+        "x": 540,
+        "y": 966
+      },
+      "partner": {
+        "x": 90,
+        "y": 1090,
+        "width": 900
+      },
+      "bank": {
+        "x": 170,
+        "y": 1190,
+        "width": 740
+      }
+    }
+  },
+  "colors": {
+    "accent": "#009AA6",
+    "accentHi": "#2FC4CE"
+  },
+  "headerSizes": {
+    "partnerLogoH": 92,
+    "kh": 66,
+    "bsiW": 170,
+    "nhW": 108
+  },
+  "outroSizes": {
+    "partnerLogoW": 250,
+    "kh": 96,
+    "bsiW": 190,
+    "nhW": 140
+  },
+  "srt": [],
+  "variant": "",
+  "output": {
+    "directory": "nama-kbih",
+    "filename": "DAM_HAJI_2027_NAMA_KBIH.mp4"
+  },
+  "brandingHierarchy": [
+    "KBIH",
+    "Kemenhaj",
+    "BSI",
+    "LAZ Nurul Hayat"
+  ]
+}

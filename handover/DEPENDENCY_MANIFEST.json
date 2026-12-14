@@ -1,0 +1,38 @@
+{
+  "audited": "2026-12-14",
+  "basis": "actual project files + commands run on the original Windows 10 machine",
+  "node": {
+    "declaredInPackageJson": {"remotion": "^4.0.549", "@remotion/cli": "^4.0.549", "react": "^19.3.1", "react-dom": "^19.3.1", "@fontsource/poppins": "^5.3.1", "typescript": "^7.0.2", "@types/react": "^19.3.3", "@remotion/google-fonts": "^4.0.549", "@remotion/media-utils": "^4.0.549"},
+    "installedVersions": {"remotion": "4.0.549", "@remotion/cli": "4.0.549", "react": "19.3.1", "react-dom": "19.3.1", "typescript": "7.0.2", "@fontsource/poppins": "5.3.1"},
+    "lockfile": "package-lock.json (present)",
+    "declaredButUnused": ["@remotion/google-fonts", "@remotion/media-utils"],
+    "importedInSrc": ["react", "remotion"],
+    "note": "No animation/3D library; extrusion, perspective, springs are CSS + remotion spring/interpolate"
+  },
+  "python": {
+    "version": "3.12.10",
+    "requirementsFile": "requirements.txt (created during handover; pins versions found installed)",
+    "packages": {"faster-whisper": "1.2.1", "av": "19.1.0", "ctranslate2": "4.9.3", "onnxruntime": "1.32.0", "numpy": "2.5.5", "huggingface_hub": "2.7.0", "tokenizers": "0.23.3"},
+    "neededFor": "tools/transcribe.py only (optional). Scripts build_audio/render_partner/partner_srt/analyze_clip/preflight use the standard library",
+    "installedGlobally": true,
+    "note": "was installed with a plain global pip install, not in a venv; av 19.1.0 breaks faster-whisper's own decoder (metadata_errors) so audio is decoded with ffmpeg instead"
+  },
+  "system": {
+    "ffmpeg": "9.1-full_build-www.gyan.dev (GPL build)", "ffprobe": "9.1", "node": "v24.15.0", "npm": "11.12.1", "os": "Windows 10 Home 10.0.19045",
+    "chromeHeadlessShell": "158.0.8127.2 (auto-downloaded by Remotion into node_modules/.remotion)", "gpu": "not used"
+  },
+  "downloadedOutsideProject": [{"what": "faster-whisper 'small' model (~460 MB)", "where": "user Hugging Face cache (~/.cache/huggingface)", "needed": false}],
+  "worksOnlyBecauseOfOriginalMachine": [
+    "ffmpeg/ffprobe on PATH (winget Gyan.FFmpeg) — not bundled",
+    "global pip packages for ASR — no venv/requirements existed before handover",
+    "parent folder <parent-workspace>/node_modules (Remotion 4.0.548, other project) — causes version-mismatch warning; not required",
+    "HF model cache — optional"
+  ],
+  "fonts": {"Poppins": "public/fonts/*.woff2 (included in project); license SIL OFL 1.1 via @fontsource"},
+  "licensesToVerify": {
+    "Remotion": "check Remotion license terms for company use at https://www.remotion.pro/license before distributing/using commercially (not verified here)",
+    "FFmpeg full build": "GPL — fine for use; check if redistributing binaries",
+    "React": "MIT", "faster-whisper": "MIT (per project page; unverified here)", "Poppins": "SIL OFL 1.1"
+  },
+  "unverified": ["macOS/Linux execution", "Node versions other than 24.15.0", "standalone copy of the project outside the parent folder", "tools/render_general.py end-to-end"]
+}

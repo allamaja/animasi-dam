@@ -1,0 +1,30 @@
+{
+  "name": "dam-haji-2027",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:general": "python tools/production.py render",
+    "render:partner": "python tools/production.py render",
+    "preview:partner": "python tools/production.py preview",
+    "validate:partner": "python tools/production.py validate",
+    "check": "python tools/production.py check",
+    "prepare:partner": "python tools/production.py prepare",
+    "release:kit": "python tools/package_release.py"
+  },
+  "dependencies": {
+    "@fontsource/poppins": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  }
+}

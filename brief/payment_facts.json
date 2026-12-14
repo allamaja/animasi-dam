@@ -1,0 +1,41 @@
+{
+  "source": "assets/reference/source_poster.webp",
+  "status": "Transcribed and visually checked against supplied poster; not independently verified with bank or PIC. Human approval required before publication.",
+  "title": "Pembayaran DAM Haji 2027",
+  "subtitle": "Melalui Bank Syariah Indonesia (BSI)",
+  "scope": "Bagi jamaah haji yang melaksanakan DAM Haji di Indonesia dan memilih LAZNAS Nurul Hayat untuk pelaksanaan DAM",
+  "methods": [
+    {
+      "id": 1,
+      "name": "Teller BSI",
+      "instruction": "Sampaikan bahwa Anda memilih membayar DAM melalui LAZ Nurul Hayat."
+    },
+    {
+      "id": 2,
+      "name": "Transfer",
+      "instruction": "Transfer ke rekening LAZ Nurul Hayat dan cantumkan Nama Lengkap dan Nomor Porsi di keterangan transaksi."
+    }
+  ],
+  "amount_idr": 3500000,
+  "amount_display": "Rp3.500.000",
+  "bank": "Bank Syariah Indonesia (BSI)",
+  "account_number_display": "7399 103 813",
+  "account_number_digits": "7399103813",
+  "recipient_label": "LAZ Nurul Hayat",
+  "transaction_note": "Nama Lengkap dan Nomor Porsi",
+  "confirmation_applies_to_both_methods": true,
+  "confirmation_url": "nurulhayat.org/damnurulhayat",
+  "proof_check_when": "H+1",
+  "proof_check_explanation": "Satu hari setelah pembayaran",
+  "proof_check_url": "dam.haji.go.id",
+  "contact_label": "Info & Konfirmasi",
+  "contact_display": "0822 9755 9755",
+  "contact_digits": "082297559755",
+  "contact_channel_verified": false,
+  "poster_footer": "nurulhayatku | zakatkita.org",
+  "logo_order": [
+    "Nurul Hayat",
+    "Kementerian Haji dan Umrah",
+    "BSI"
+  ]
+}
