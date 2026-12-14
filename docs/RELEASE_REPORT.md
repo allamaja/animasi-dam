@@ -1,5 +1,9 @@
 # Release and verification — kit 1.0.0
 
+## Current full-render status — 14 December 2026
+
+Both full-length 1080x1920 production rebuilds now PASS from a new extraction of the exact released kit with fresh npm ci. See [full-render report](FULL_RENDER_VERIFICATION_2026-12-14.md) and its JSON evidence for commands, timings, codecs, decoded frames, loudness and hashes. Approved files and all originally packaged source files were verified unchanged. Earlier statements below about untested full rebuilds describe the original freeze and are superseded by this addendum. Human listening/PIC approval remain outstanding.
+
 Date: 14 December 2026, Asia/Jakarta. Internal production kit; publication sign-off is separate. Baseline preserved: general V2.2 and Roudhotul V2. Backup created before edits. No raw clip, approved final MP4, payment-facts JSON, general scene design, shared narration or approved default coordinates changed. Package versions exactly match original lockfile; only root engine metadata added. Source/assets/media sizes were classified before Git staging; largest tracked original partner logo about5MB, video clips deliberately external to ordinary Git history.
 
 ## Independently verified
@@ -26,9 +30,9 @@ Drive incident:initial owner-only readback later showed inherited anyone:writer.
 
 ## Not tested / remaining decisions
 
-No full-length1080x1920 master rebuild end-to-end in this release:representative video renders, full audio builds and short mux independently tested instead. Existing approved lineage videos retained. Full-duration commands exist but are NOT certified newly completed. Default eight-second preview range was not run in full; representative --frames ranges were. No new Studio session, no clean ASR pip installation/model inference, no new Flow generation or preset migration. macOS/Linux, Node22, Antigravity/Cursor sessions and assistant auto-discovery remain untested. No human listening QA, all-frame QC, PIC transaction/logo approval or organization Remotion entitlement newly established. Roudhotul V2 still lacks final BSI sentence and has low header clearance; form source remains low resolution. Do not claim publication ready.
+Both full-length 1080x1920 production rebuilds were subsequently completed from the released kit and passed the technical checks in FULL_RENDER_VERIFICATION_2026-12-14.md. Existing approved lineage videos were retained unchanged. Default eight-second preview range was not run in full; representative --frames ranges were. No new Studio session, no clean ASR pip installation/model inference, no new Flow generation or preset migration. macOS/Linux, Node22, Antigravity/Cursor sessions and assistant auto-discovery remain untested. No human listening QA, all-frame QC, PIC transaction/logo approval or organization Remotion entitlement newly established. Roudhotul V2 still lacks final BSI sentence and has low header clearance; form source remains low resolution. Do not claim publication ready.
 
-GitHub:local repository prepared, organization-owned private remote blocked by invalid gh token and no available authorized organization/repository. No personal-company repository guessed, no public repo, no history discarded. Tag kit-v1.0.0 corresponds to source package version; Git remote link unavailable. Source checkpoint details in local release receipt.
+Historical GitHub status at ZIP freeze:local repository prepared, organization-owned private remote blocked by invalid gh token and no available authorized organization/repository. No personal-company repository guessed, no public repo, no history discarded. Tag kit-v1.0.0 corresponds to source package version; Git remote link unavailable. Source checkpoint details in local release receipt.
 
 ## Post-freeze GitHub authorization
 After the ZIP was frozen/uploaded, the user explicitly selected https://github.com/allamaja/animasi-dam. gh authentication then checked valid. Repository initial visibility PUBLIC was changed to PRIVATE and verified before pushing company source. Original initial commit is preserved in merge ancestry. The kit-v1.0.0 tag stays on the exact original source freeze; later commits contain repository integration/documentation only. The earlier GitHub blocker above is historical release-time status. Actual push/remote verification is recorded in the distribution receipt.

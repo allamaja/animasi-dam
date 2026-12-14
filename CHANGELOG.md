@@ -10,3 +10,7 @@
 
 ## Video historis (bukan versi kit)
 V2.2 umum: refinement branding saja. V2.1: timeline 1583 frame, vector H+1, screenshot form asli, audio native. Roudhotul V2: opening band 8 detik, 1563 frame; kalimat BSI terakhir belum ada. Catatan asli disimpan di docs/history/.
+
+## Verification addendum — 14 Desember 2026
+- Kedua render penuh 1080x1920 dari ekstraksi kit baru dan npm ci lulus, termasuk audio/mux, decode seluruh stream, frame count, loudness dan faststart.
+- Source kit, ZIP/tag 1.0.0 dan output approved tidak diubah. Laporan serta bukti teknis diperbarui; tidak ada perubahan kreatif atau runtime.

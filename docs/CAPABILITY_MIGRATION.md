@@ -30,7 +30,7 @@ No required skill, proprietary plugin or MCP integration was found in the runtim
 
 | Environment | Portable setup | Compatibility actually demonstrated |
 |---|---|---|
-| Codex | Open project and provide AGENTS.md + docs/AI_PRODUCTION_PROMPT.md; use terminal commands | Current audit, editing, npm ci, validation and representative verification |
+| Codex | Open project and provide AGENTS.md + docs/AI_PRODUCTION_PROMPT.md; use terminal commands | Current audit, editing, fresh npm ci, validation, representative verification and both full 1080x1920 rebuilds |
 | Claude Code | Open project; CLAUDE.md forwards to AGENTS.md; same CLI | Existing production history, not retested in a new Claude session |
 | Antigravity | Open project and explicitly provide AGENTS.md/prompt; same CLI | Not tested; instruction auto-discovery not assumed |
 | Cursor | Open project and explicitly provide AGENTS.md/prompt; same CLI | Not tested; no proprietary .cursor rules required |
@@ -57,3 +57,5 @@ Remotion licence and institutional asset permissions remain organization/PIC res
 production.py centralizes validate/check/prepare/preview/render and uses explicit local Remotion CLI via node (avoids shell-dependent npx). Python subprocess uses sys.executable for child scripts. Relative assets, local fonts and JSON controls avoid machine paths. render_general.py/render_partner.py remain compatibility wrappers. Audio builder preserves source processing. partner_srt.py now uses shipped brief/general_actual.srt, eliminating dependence on excluded output/ files. package_release.py is allowlisted; verify_manifest.py verifies media restoration. See RELEASE_REPORT.md for exact tests and limits. No claim of testing full production on every assistant/OS.
 
 Optional Windows long-path workaround: set REMOTION_BROWSER_EXECUTABLE to an installed compatible Chrome Headless Shell executable in a short folder. This is an environment override, never a machine path stored in source/config. Default remains Remotion auto-download. Preview uses exact scale0.5 (540x960), avoiding fractional output dimensions. FFmpeg concat lists now use same-folder basenames to avoid absolute machine paths and apostrophes in parent directory names.
+
+Full-render addendum: both production rebuild commands completed from a new ZIP extraction with fresh npm ci. See FULL_RENDER_VERIFICATION_2026-12-14.md and JSON evidence. Clean source files and approved outputs remained unchanged; browser runtime reused via documented override. Other operating systems/assistant sessions still untested.
