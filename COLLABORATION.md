@@ -9,3 +9,6 @@ Untuk Git: gunakan branch `partner/<slug>` atau `fix/<topik>`, lakukan commit te
 Repo yang secara eksplisit ditentukan pengguna: https://github.com/allamaja/animasi-dam. Repo awalnya PUBLIC dan hanya berisi README awal; visibilitas diubah ke PRIVATE dan diverifikasi sebelum source perusahaan dikirim. Riwayat initial commit dipertahankan melalui merge, tanpa force push. Tag kit-v1.0.0 menyimpan source pembekuan ZIP. Gunakan branch terpisah dan PR untuk perubahan berikutnya. Autentikasi gh saat publikasi sudah valid; jangan menyalin token atau konfigurasi akun ke proyek.
 
 Folder Drive baru dibatasi pemilik akun terhubung; admin dapat memberi akses hanya pada anggota berwenang setelah daftar penerima tersedia. Tidak ada tautan anyone/domain atau perubahan izin otomatis. Jangan upload data jamaah, KTP, bukti bayar, atau arsip pribadi. Lihat docs/DISTRIBUTION.md.
+
+## Perubahan akses — 14 Desember 2026
+Instruksi pengguna terbaru secara eksplisit membuka akses agar tim tidak perlu undangan collaborator. GitHub allamaja/animasi-dam sudah PUBLIC dan terverifikasi. Ini menggantikan aturan PRIVATE sebelumnya; jangan mengembalikan status tanpa instruksi baru. Target Drive adalah siapa pun dengan tautan sebagai Viewer, bukan Editor. Status Drive harus dibaca ulang sebelum dinyatakan terbuka. Tidak ada perubahan kreatif, ZIP rilis, atau output approved.
