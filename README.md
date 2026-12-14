@@ -57,4 +57,4 @@ Unduhan ZIP lengkap sudah menyertakan media. Checkout Git saja memerlukan pemuli
 
 Kebutuhan wajib/opsional, akun Flow, kemampuan AI dan kompatibilitas: docs/CAPABILITY_MIGRATION.md. Pada Windows pilih folder ekstrak pendek untuk menghindari batas path browser.
 
-Repositori source resmi yang ditentukan pengguna: https://github.com/allamaja/animasi-dam (PRIVATE). Tag kit-v1.0.0 menunjuk source persis saat ZIP 1.0.0 dibekukan; commit sesudahnya memuat integrasi riwayat dan informasi publikasi GitHub.
+Repositori source resmi yang ditentukan pengguna: https://github.com/allamaja/animasi-dam (PUBLIC, atas instruksi terbaru pengguna 14 Desember 2026). Tag kit-v1.0.0 menunjuk source persis saat ZIP 1.0.0 dibekukan; commit sesudahnya memuat integrasi riwayat dan informasi publikasi GitHub.
