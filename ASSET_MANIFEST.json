@@ -1,0 +1,279 @@
+{
+  "kitVersion": "1.0.0",
+  "note": "public/raw and public/partners are generated staging; not shipped. No approved output files duplicated in kit. All required original clips included.",
+  "assets": [
+    {
+      "path": "assets/branding/header_compact.png",
+      "bytes": 58092,
+      "sha256": "b19004fc1362e9586dc046a2009222b8eaa020f7732ebbef845068a9834b6335",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/header_full_canvas.png",
+      "bytes": 68837,
+      "sha256": "aa4b53028a34a19df3bccf702d0d08702fa4e8057fc01b4db1e5024ed77423d0",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_bsi.png",
+      "bytes": 30889,
+      "sha256": "d08cdebbee4cbd658d3bf97c269a8930e54e1b6111271d8d000f497ef264efce",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_bsi.webp",
+      "bytes": 11582,
+      "sha256": "8f6fa7d04808e1fda44e6ff6f71e39ef4e92ccefb9ecaef001da394f320559e5",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_kemenhaj.png",
+      "bytes": 563552,
+      "sha256": "95dd82db92e86d6983a4bef0329662967bbd6fc54dc890bb9f7b7d960ca27bf2",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_kemenhaj.webp",
+      "bytes": 314568,
+      "sha256": "76bd3a20c2d6599b5df43c0f8b62f3f747611cba7393ebfe8ed78854ba33eac6",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_nurul_hayat.png",
+      "bytes": 11791,
+      "sha256": "3403ee98300b282260ee7b8724b1fdc2dcb28082436cd4b54f5d2120823653a9",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/branding/logo_nurul_hayat.webp",
+      "bytes": 3666,
+      "sha256": "693ca4a649b3da956b997f39ba2adffcb47561ce9a5211a925e12909fe6f4541",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/character/closeup.png",
+      "bytes": 2236251,
+      "sha256": "af429767506ff7eeab54a0fc95c3feff7696d3e0aa58b0c33b168678826f58ec",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/character/full_body.png",
+      "bytes": 1910813,
+      "sha256": "d12fab101b539a5dcfb89a63596d79a8fad56cfc6e0eae4a88cf5f47155ba786",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/character/medium.png",
+      "bytes": 1895180,
+      "sha256": "fae44b40d88fd50777793202a9797cadb4c2bc0111998aba6c03106ecc499571",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/character/option_c_character_sheet.png",
+      "bytes": 1827916,
+      "sha256": "1b20a682eea2f905de2fd61962e02b06105d3a5dbc6e14ede1509d95d4bd45a1",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/branding_mockup_not_final.png",
+      "bytes": 1743945,
+      "sha256": "1db39b5ce95363c625784c8afcb1263c8ef53dd9626ca51de995d5fac40223a0",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/confirmation_form.jpg",
+      "bytes": 30135,
+      "sha256": "135f522fdf223157ef58308e9ce08ec2a8f731bfc762e2135542ae5ea8822791",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/scene01_review.jpg",
+      "bytes": 46695,
+      "sha256": "80a0ecd46fd07b4517a5d977ad41e039feab0c63f7cefd08f4036b5d5e44ad38",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/scene02_comparison.jpg",
+      "bytes": 99854,
+      "sha256": "f402d73777588fb4512657df3a44f28d04ee287a4d1d237e45deb20fb587f0b9",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/source_poster.webp",
+      "bytes": 77814,
+      "sha256": "73bf9c6a46f83ed7447f4f0372a97ccb30b627c83386843053d88f2e6f1c8c88",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "assets/reference/style_reference.mp4",
+      "bytes": 10937692,
+      "sha256": "6217ed5cc3c491dea0118440cf06b9f851c9854479d54c16dd6d923509d9ced7",
+      "role": "reference",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "assets/reference/style_reference_contact_sheet.jpg",
+      "bytes": 225893,
+      "sha256": "289eae892299d7496c3abedf0da83be95fbd811f0cd96b27a347bfdb635ede94",
+      "role": "reference",
+      "git": "tracked"
+    },
+    {
+      "path": "partners/roudhotul-aalamiin/LOGO RA.png",
+      "bytes": 5023558,
+      "sha256": "9cc9bf05467e90fa4947a53811203ad0ffee5d398dba8798a6e9bab75c2e3643",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "partners/roudhotul-aalamiin/scene01.mp4",
+      "bytes": 3979281,
+      "sha256": "2f27c95abc972726ddf095255c21c356f8171f5be4d6af3f4374c7b70e1751fe",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "partners/roudhotul-aalamiin/scene01_V2.mp4",
+      "bytes": 7767064,
+      "sha256": "3173de76cdd147c654b93d9d94acef38fe94eef41897df1d83bc32db52951ba0",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "public/brand/confirmation_form.jpg",
+      "bytes": 30135,
+      "sha256": "135f522fdf223157ef58308e9ce08ec2a8f731bfc762e2135542ae5ea8822791",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/brand/header_compact.png",
+      "bytes": 58092,
+      "sha256": "b19004fc1362e9586dc046a2009222b8eaa020f7732ebbef845068a9834b6335",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/brand/header_full_canvas.png",
+      "bytes": 68837,
+      "sha256": "aa4b53028a34a19df3bccf702d0d08702fa4e8057fc01b4db1e5024ed77423d0",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/brand/logo_bsi.png",
+      "bytes": 30889,
+      "sha256": "d08cdebbee4cbd658d3bf97c269a8930e54e1b6111271d8d000f497ef264efce",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/brand/logo_kemenhaj.png",
+      "bytes": 563552,
+      "sha256": "95dd82db92e86d6983a4bef0329662967bbd6fc54dc890bb9f7b7d960ca27bf2",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/brand/logo_nurul_hayat.png",
+      "bytes": 11791,
+      "sha256": "3403ee98300b282260ee7b8724b1fdc2dcb28082436cd4b54f5d2120823653a9",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/fonts/OFL.txt",
+      "bytes": 6175,
+      "sha256": "5c4a92c8f8ce0ab211f4c72889d82383c9644546115d9ba39a4f2d5b8f37014b",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/fonts/poppins-latin-500-normal.woff2",
+      "bytes": 7748,
+      "sha256": "cd36de204aca2d5fa263a731f7c20009b5e3d754ba1f1e03c33e93a48f3e7446",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/fonts/poppins-latin-600-normal.woff2",
+      "bytes": 8000,
+      "sha256": "f4e80d9dfd374d02989b87a27b5ed4cb78fbb177c27f1478e9a8b0afb7513149",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/fonts/poppins-latin-700-normal.woff2",
+      "bytes": 7816,
+      "sha256": "9338e65fc077355c7a87ae0d64cc101e23b9bf8ad78ae65f0f319c857311b526",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "public/fonts/poppins-latin-800-normal.woff2",
+      "bytes": 7824,
+      "sha256": "60bf0aba6526436f3930c58c12047687fbb6bff4dd180cce4613458ed3439ea2",
+      "role": "branding/font/partner asset",
+      "git": "tracked"
+    },
+    {
+      "path": "raw/scene01.mp4",
+      "bytes": 3144966,
+      "sha256": "11eb0b79bc64aa315d8fcea326454b54761751e84bc6c06ba5f6d2d3510810cf",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "raw/scene02.mp4",
+      "bytes": 5122939,
+      "sha256": "10fb94e95384554c45c910094040cbd45ab069428a3d423c02eadcee6b79ee0e",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "raw/scene03.mp4",
+      "bytes": 4963091,
+      "sha256": "e791adb6d6cd1a40ce5fa27df78d79d70b27057438c6499edb87031459e3ea2d",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "raw/scene04.mp4",
+      "bytes": 4179839,
+      "sha256": "19f9a2a0cb4012f29fc8779b130668abe93837ac21204e9b6a33b28743f28446",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "raw/scene05.mp4",
+      "bytes": 3571417,
+      "sha256": "bcddcf5a5763fb38a4ee666985706c15026f558aa3bdf20581bd09dc7ff1559c",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    },
+    {
+      "path": "raw/scene06.mp4",
+      "bytes": 2850853,
+      "sha256": "9f5601644886ab00eebaec4089701508b570bc902c38259d2e622d0d742b28ae",
+      "role": "original footage",
+      "git": "external media in same-version kit"
+    }
+  ]
+}

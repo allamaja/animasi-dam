@@ -1,0 +1,167 @@
+{
+  "status": "Planning cues only; replace with actual clip/word timings after inspection.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "custom_voice": "Aoede Kustom",
+  "music": false,
+  "scenes": [
+    {
+      "id": "01",
+      "expected_file": "raw/scene01.mp4",
+      "target_duration_sec": 10,
+      "title": "Opening",
+      "target_dialogue_not_transcript": "Bapak dan Ibu jamaah haji, pembayaran dam haji dua ribu dua puluh tujuh melalui Nurul Hayat dapat dilakukan melalui BSI.",
+      "voice_mode": "on-camera",
+      "package_status": "available_visual_approved_audio_pending",
+      "approx_overlays": [
+        {
+          "in_sec": 1,
+          "out_sec": 10,
+          "text": "Pembayaran DAM Haji 2027"
+        },
+        {
+          "in_sec": 3,
+          "out_sec": 10,
+          "text": "Melalui Bank Syariah Indonesia (BSI)"
+        },
+        {
+          "in_sec": 4,
+          "out_sec": 10,
+          "text": "Bagi jamaah yang melaksanakan DAM di Indonesia dan memilih LAZ Nurul Hayat"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "expected_file": "raw/scene02.mp4",
+      "target_duration_sec": 12,
+      "title": "Teller BSI",
+      "target_dialogue_not_transcript": "Cara pertama, melalui teller BSI. Sampaikan pilihan LAZ Nurul Hayat sebagai pelaksana dam. Bayar tiga juta lima ratus ribu rupiah.",
+      "voice_mode": "off-screen",
+      "package_status": "final_missing_candidates_available",
+      "approx_overlays": [
+        {
+          "in_sec": 0,
+          "out_sec": 12,
+          "text": "Cara 1 — Teller BSI"
+        },
+        {
+          "in_sec": 3,
+          "out_sec": 7,
+          "text": "Pilih LAZ Nurul Hayat sebagai pelaksana DAM"
+        },
+        {
+          "in_sec": 6,
+          "out_sec": 12,
+          "text": "Rp3.500.000"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "expected_file": "raw/scene03.mp4",
+      "target_duration_sec": 12,
+      "title": "Transfer",
+      "target_dialogue_not_transcript": "Cara kedua, transfer tiga juta lima ratus ribu rupiah ke rekening LAZ Nurul Hayat. Cantumkan nama lengkap dan nomor porsi pada keterangan transaksi.",
+      "voice_mode": "on-camera then same voice",
+      "package_status": "missing",
+      "approx_overlays": [
+        {
+          "in_sec": 0,
+          "out_sec": 12,
+          "text": "Cara 2 — Transfer"
+        },
+        {
+          "in_sec": 2,
+          "out_sec": 12,
+          "text": "Rp3.500.000"
+        },
+        {
+          "in_sec": 4,
+          "out_sec": 12,
+          "text": "Rekening BSI • 7399 103 813 • LAZ Nurul Hayat"
+        },
+        {
+          "in_sec": 7,
+          "out_sec": 12,
+          "text": "Keterangan transaksi: Nama Lengkap dan Nomor Porsi"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "expected_file": "raw/scene04.mp4",
+      "target_duration_sec": 8,
+      "title": "Konfirmasi",
+      "target_dialogue_not_transcript": "Setelah melakukan pembayaran, jangan lupa mengisi formulir konfirmasi melalui website Nurul Hayat yang tertera pada layar.",
+      "voice_mode": "off-screen",
+      "package_status": "missing",
+      "approx_overlays": [
+        {
+          "in_sec": 0,
+          "out_sec": 8,
+          "text": "Isi Formulir Konfirmasi"
+        },
+        {
+          "in_sec": 2,
+          "out_sec": 8,
+          "text": "nurulhayat.org/damnurulhayat"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "expected_file": "raw/scene05.mp4",
+      "target_duration_sec": 8,
+      "title": "Pengecekan H+1",
+      "target_dialogue_not_transcript": "Bukti pembayaran dam dapat dicek satu hari setelah pembayaran, melalui website resmi yang tertera pada layar.",
+      "voice_mode": "off-screen",
+      "package_status": "missing",
+      "approx_overlays": [
+        {
+          "in_sec": 0,
+          "out_sec": 8,
+          "text": "Cek Bukti Pembayaran DAM"
+        },
+        {
+          "in_sec": 2,
+          "out_sec": 8,
+          "text": "H+1 — Satu hari setelah pembayaran"
+        },
+        {
+          "in_sec": 3,
+          "out_sec": 8,
+          "text": "dam.haji.go.id"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "expected_file": "raw/scene06.mp4",
+      "target_duration_sec": 8,
+      "title": "Closing",
+      "target_dialogue_not_transcript": "Jika membutuhkan bantuan, silakan hubungi layanan Nurul Hayat melalui nomor yang tertera. Terima kasih.",
+      "voice_mode": "on-camera",
+      "package_status": "missing",
+      "approx_overlays": [
+        {
+          "in_sec": 0,
+          "out_sec": 8,
+          "text": "Info & Konfirmasi"
+        },
+        {
+          "in_sec": 2,
+          "out_sec": 8,
+          "text": "0822 9755 9755"
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "target_duration_sec": 3,
+    "optional": true,
+    "text": "Info & Konfirmasi — 0822 9755 9755"
+  },
+  "target_total_sec_with_outro": 61
+}
